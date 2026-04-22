@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+.header {
+    padding: 10px 180px;
+    width: 100%;
+    display: flex;
+    top: 0;
+    left: 0;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+
+
+.logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.nav a {
+    color: #fff;
+    margin-left: 40px;
+    position: relative;
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
+.nav a::after {
+    background-color: #fff;
+    width: 100%;
+    height: 3px;
+    left: 0;
+    bottom: -6px;
+    border-radius: 5px;
+    position: absolute;
+    content: '';
+    transform: scaleX(0);
+    transition: 0.5s;
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
+}
+
+.home {
+    background: url(fresh-coffee-steams-wooden-table-close-up-generative-ai_188544-8923.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 70px 0;
+}
+.home .center {
+    width: 35%;
+    position: relative;
+    border: 2px solid var(--white-color);
+    background-color: hsla(0, 35%, 93%, 0.1);
+    position: relative;
+    margin-inline: 1.5rem;
+    padding: 1.5rem 1.5rem;
+    border-radius: 1rem;
+    backdrop-filter: blur(5px);
+}
+
+
+
+.center .input-box {
+    width: 100%;
+    height: 65px;
+    margin: 10px 0;
+    position: relative;
+}
+
+ .input-box input {
+    color: #ddd;
+    background: transparent;
+    width: 100%;
+    height: 50px;
+    padding: 0 20px 0 25px;
+    border: 1px solid #fff;
+    outline: none;
+    border-radius: 40px;
+    font-size: 16px;
+
+} 
+
+.input-box label {
+    color: #fff;
+    position: absolute;
+    padding: 6px;
+    top: -33px;
+    left: 18px;
+    margin: 2px 1px 0 4px;
+    pointer-events: none;
+    vertical-align: middle;
+}
+
+
+.center .checkbox_1 {
+    font-size: .9em;
+    color: #fff;
+    margin: -25px 25px 15px;
+    display: flex;
+    justify-content: left;
+    padding: 20px 0 6px;
+}
+
+.checkbox_1  input {
+    accent-color: rgb(5, 4, 4);
+    margin-left: 10px;
+}
+
+
+
+.btn {
+    color: #fff;
+    background: #090706;
+    width: 100%;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+}
+.btn:hover{
+    color: #090706;
+    background: hsla(0, 0%, 100%, 0.286);
+    width: 100%;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.register-link {
+    color: #fff;
+    font-size: .9em;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+/*  */
+.success input {
+    border-color: #09c372;
+}
+
+.error input {
+    
+    border-color: #ff3860;
+    font-size: 16px;
+}
+
+.error {
+    color: #ff3860;
+    font-size: 12px;
+    height: 10px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Page sign up</title>
+    <link rel="stylesheet" href="css/master.css">
+    <style></style>
+</head>
+
+<body>
+    <header class="header">
+        <a href="../Page_Login/login.html" class="logo"><img src="css/1.png" alt=""></a>
+        <nav class="nav">
+            <a href="../project.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../menu/menu.html">Menu</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="center">
+            <form action="../project.html" method="post" id="form">
+                <div class="input-box">
+                    <input type="text" name="firstName" id="firstName"  placeholder="First Name" />
+                    <div class="error"></div>
+                </div>
+                <div class="input-box">
+                    <input type="text" name="lastName" id="lastName"  placeholder="Last Name" />
+                    <div class="error"></div>
+                </div>
+                <div class="input-box">
+                    <input type="email" name="email" id="email"  placeholder="Email" title="invalid email"/>
+                    <div class="error"></div>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="password" id="password"  placeholder="password" />
+                    <div class="error"></div>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="cpassword" id="cpassword"  placeholder="confirm password" />
+                    <div class="error"></div>
+                </div>
+                <div class="checkbox_1">
+                    <label for="checkbox">
+                        I agree to the ArabicaTerms.</label>
+                        <input type="checkbox" required id="checkbox" title="required">
+                </div>
+                <button type="submit" class="btn">Create account</button>
+                <div class="register-link">
+                    <p class="sign up">Do you have an account? <a href="../Page_Login/login.html">Login Now.</a></p>
+                </div>
+            </form>
+    </section>
+ 
+    </div>
+    <script src="../valid.js"></script>
+</body>
+
+</html>

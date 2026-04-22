@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/product.css">
+  <link rel="stylesheet" href="CSS/header.css">
+  <link rel="stylesheet" href="CSS/all.min.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <title>Document</title>
+</head>
+<body>
+  <!-- Start Nav -->
+  <header>
+    <div class="container">
+      <a href="#"><img src="img/home/logo2.png" alt=""></a>
+      <nav>
+        <i class="fas fa-bars toggle-menu"></i>
+        <ul>
+          <li ><a href="home.html">Back to home</a></li>
+          <li class="active-h"><a href="adventure-product.html">All Product</a></li>
+          <li><a href="home.html#about">About us</a></li>
+         
+          </li>
+        </ul>
+        <div class="form">
+          <i class="fas fa-search"></i>
+        </div>
+         <!--  -->
+      
+      <div class="icon-cart">
+        <svg aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 18 20"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm0 0h8m-8 0-1-4m9 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-9-4h10l2-7H3m2 7L3 4m0 0-.792-3H1"
+          />
+        </svg>
+        <span>0</span>
+        <div class="list"></div>
+      </div>
+      <!--  -->
+      </nav>    
+    </div>
+    
+  </header>
+
+  <div class="books-container">
+    <div class="box" id="1">
+      <div class="box-container">
+        <i class="fa-solid fa-heart"></i>
+        <img src="img/Adventure_images/The City of Ember.jpg" id="1" alt="">
+        <div class="text">
+          <h2>The City of Ember</h2>
+          <p>$20.0</p>
+          <div class="author">Author: <span>Ahmed</span></div>
+          <div class="desc">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus expedita eum blanditiis ipsum, unde fugiat facere quis suscipit earum libero debitis culpa aliquam ea doloribus provident corrupti nulla enim maxime!
+          Vero voluptas iste excepturi aspernatur, sed mollitia impedit magni nobis ullam optio, atque dolor iusto debitis architecto enim ab molestias, quod maiores tempora! Et, nulla numquam. Incidunt ratione adipisci nisi!
+          delectus explicabo vel aliquam laborum maxime enim dolorem aliquid illo. Unde necessitatibus repellendus cupiditate pariatur.</div>
+          <button class="addCart" id="1" data-id="1">Add to cart</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="box" id="2">
+      <div class="box-container">
+        <i class="fa-solid fa-heart"></i>
+        <img src="img/Adventure_images/The City of Ember.jpg" id="1" alt="">
+        <div class="text">
+          <h2>The City of Ember</h2>
+          <p>$20.0</p>
+          <div class="author">Author: <span>Ahmed</span></div>
+          <div class="desc">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus expedita eum blanditiis ipsum, unde fugiat facere quis suscipit earum libero debitis culpa aliquam ea doloribus provident corrupti nulla enim maxime!
+          Vero voluptas iste excepturi aspernatur, sed mollitia impedit magni nobis ullam optio, atque dolor iusto debitis architecto enim ab molestias, quod maiores tempora! Et, nulla numquam. Incidunt ratione adipisci nisi!
+          delectus explicabo vel aliquam laborum maxime enim dolorem aliquid illo. Unde necessitatibus repellendus cupiditate pariatur.</div>
+          <button class="addCart" id="2" data-id="2">Add to cart</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- cart -->
+<div class="cartTab">
+  <h1>Shopping Cart</h1>
+  <div class="listCart"></p></div>
+  <div class="btn">
+    <button class="close">CLOSE</button>
+    <button class="checkOut">Check Out</button>
+  </div>
+</div>
+<!-- cart end --> 
+<script src="cart.js"></script>
+</body>
+</html>
